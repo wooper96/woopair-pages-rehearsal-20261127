@@ -1,4 +1,1 @@
-{
-  "schemaVersion": 1,
-  "tournaments": []
-}
+{"schemaVersion":1,"tournaments":[{"id":"65cefccc-92ce-4b61-a155-e41940b6f1eb","revision":"bb9ab229-56d8-48bf-8365-400c5562090f","revisionNumber":1,"displayName":"WooPair Pages Rehearsal 2026-11-27","gameType":"TCG","eventType":"CUSTOM","phase":"SETUP","updatedAt":"2026-11-27T17:45:19.013Z"}]}
